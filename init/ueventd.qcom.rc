@@ -431,3 +431,31 @@ firmware_directories /vendor/firmware_mnt/image/
 /sys/class/graphics/fb0     mode                     0664    system  graphics
 /sys/class/graphics/fb0     msm_cmd_autorefresh_en   0664    system  graphics
 /sys/class/graphics/fb0     dynamic_bitclk           0664    system  graphics
+
+# NFC
+/dev/cxd224x-i2c          0660   nfc        nfc
+/dev/nfc_gpio_drv         0660   nfc        nfc
+/dev/nfc_i2c_drv          0660   nfc        nfc
+/dev/snfc_en              0660   nfc        nfc
+
+# Sensor hub
+/dev/shpsals_read         0660   system     system
+/dev/shtimer              0660   root       system
+/dev/shub_io_acc          0660   system     system
+/dev/shub_io_devori       0660   system     system
+/dev/shub_io_diag         0660   system     system
+/dev/shub_io_exif         0660   system     system
+/dev/shub_io_gamerot      0660   system     system
+/dev/shub_io_georv        0660   system     system
+/dev/shub_io_grav         0660   system     system
+/dev/shub_io_gyro         0660   system     system
+/dev/shub_io_gyrounc      0660   system     system
+/dev/shub_io_linearacc    0660   system     system
+/dev/shub_io_mag          0660   system     system
+/dev/shub_io_magunc       0660   system     system
+/dev/shub_io_mcu          0660   system     system
+/dev/shub_io_ori          0660   system     system
+/dev/shub_io_pedo         0660   system     system
+/dev/shub_io_pedodet      0660   system     system
+/dev/shub_io_rvect        0660   system     system
+/dev/shub_io_significant  0660   system     system

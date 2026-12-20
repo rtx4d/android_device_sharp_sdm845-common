@@ -1,0 +1,4 @@
+binder_call(hal_sh_thermal_client, hal_sh_thermal_server)
+binder_call(hal_sh_thermal_server, hal_sh_thermal_client)
+
+hal_attribute_hwservice(hal_sh_thermal, hal_sh_thermal_hwservice)

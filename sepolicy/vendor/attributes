@@ -1,0 +1,2 @@
+hal_attribute(sh_thermal)
+hal_attribute(shnvm)

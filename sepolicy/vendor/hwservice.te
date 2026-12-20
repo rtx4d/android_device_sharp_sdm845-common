@@ -1,1 +1,2 @@
-type hal_mlipay_hwservice, hwservice_manager_type;
+type hal_sh_thermal_hwservice, hwservice_manager_type;
+type hal_shnvm_hwservice, hwservice_manager_type;

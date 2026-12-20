@@ -8,3 +8,9 @@ set_prop(thermal-engine, thermal_engine_prop)
 
 dontaudit thermal-engine sysfs:dir read;
 dontaudit thermal-engine self:capability dac_override;
+
+hal_client_domain(thermal-engine, hal_sh_thermal)
+
+r_dir_file(thermal-engine, sysfs_boot_mode)
+r_dir_file(thermal-engine, sysfs_camera_status)
+r_dir_file(thermal-engine, sysfs_usb)

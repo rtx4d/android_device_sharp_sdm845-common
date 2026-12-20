@@ -1,0 +1,10 @@
+type hal_shnvm_default, domain;
+hal_server_domain(hal_shnvm_default, hal_shnvm)
+
+type hal_shnvm_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_shnvm_default)
+
+allow hal_shnvm_default block_device:dir search;
+allow hal_shnvm_default { gpt_block_device shsdf_block_device xbl_block_device }:blk_file r_file_perms;
+allow hal_shnvm_default sg_device:chr_file rw_file_perms;
+allow hal_shnvm_default self:capability sys_admin;

@@ -1,0 +1,4 @@
+binder_call(hal_shnvm_client, hal_shnvm_server)
+binder_call(hal_shnvm_server, hal_shnvm_client)
+
+hal_attribute_hwservice(hal_shnvm, hal_shnvm_hwservice)

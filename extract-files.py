@@ -18,10 +18,9 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/xiaomi/sdm845-common',
+    'device/sharp/sdm845-common',
     'hardware/qcom-caf/sdm845',
     'hardware/qcom-caf/wlan',
-    'hardware/xiaomi',
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/dataservices',
@@ -59,6 +58,10 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'odm/etc/libnfc-nci.conf': blob_fixup()
+        .regex_replace('/durable/felica', '/data/nfc'),
+    'odm/etc/libnfc-sony.conf': blob_fixup()
+        .regex_replace('/durable/felica', '/data/vendor/nfc'),
     'system_ext/bin/wfdservice': blob_fixup()
         .add_needed('libwfdservice_shim.so'),
     'system_ext/etc/permissions/qcrilhook.xml': blob_fixup()
@@ -76,13 +79,17 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libinput_shim.so'),
     'vendor/bin/pm-service': blob_fixup()
         .add_needed('libutils-v33.so'),
+    'vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.sharp.rc': blob_fixup()
+        .regex_replace(r'(?m)fingerprint@2\.1-service$', 'fingerprint@2.1-service.sharp'),
+    'vendor/lib64/com.fingerprints.extension@1.0.so': blob_fixup()
+        .replace_needed('libhidlbase.so', 'libhidlbase-v32.so'),
     ('vendor/lib64/libwvhidl.so', 'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()
         .add_needed('libcrypto_shim.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
     'sdm845-common',
-    'xiaomi',
+    'sharp',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,

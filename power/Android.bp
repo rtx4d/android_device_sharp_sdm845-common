@@ -1,5 +1,5 @@
 cc_library_static {
-    name: "libperfmgr-ext-xiaomi",
+    name: "libperfmgr-ext-sharp",
     defaults: [
         "android.hardware.power-ndk_shared",
     ],

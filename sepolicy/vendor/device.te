@@ -7,3 +7,7 @@ type gps_device, dev_type;
 type sound_device, dev_type;
 
 type vbmeta_block_device, dev_type;
+
+type shdiag_block_device, dev_type;
+type shsdf_block_device, dev_type;
+type shub_device, dev_type;

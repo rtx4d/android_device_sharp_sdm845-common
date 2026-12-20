@@ -4,12 +4,18 @@
 # Block devices
 /dev/block/platform/soc/1d84000\.ufshc/by-name/cust      u:object_r:system_block_device:s0
 /dev/block/platform/soc/1d84000\.ufshc/by-name/dtbo      u:object_r:dtbo_block_device:s0
+/dev/block/platform/soc/1d84000\.ufshc/by-name/odm_[ab]  u:object_r:system_block_device:s0
+/dev/block/platform/soc/1d84000\.ufshc/by-name/product_[ab] u:object_r:system_block_device:s0
+/dev/block/platform/soc/1d84000\.ufshc/by-name/sdl_[ab]  u:object_r:custom_ab_block_device:s0
+/dev/block/platform/soc/1d84000\.ufshc/by-name/shdiag    u:object_r:shdiag_block_device:s0
+/dev/block/platform/soc/1d84000\.ufshc/by-name/splash_[ab] u:object_r:custom_ab_block_device:s0
 /dev/block/platform/soc/1d84000\.ufshc/by-name/system    u:object_r:system_block_device:s0
 /dev/block/platform/soc/1d84000\.ufshc/by-name/vbmeta    u:object_r:vbmeta_block_device:s0
 /dev/block/platform/soc/1d84000\.ufshc/by-name/vendor    u:object_r:system_block_device:s0
+/dev/block/platform/soc/1d84000\.ufshc/by-name/version_[ab] u:object_r:custom_ab_block_device:s0
+/dev/block/sdf                                           u:object_r:shsdf_block_device:s0
 
 # Camera
-/(vendor|system/vendor)/bin/remosaic_daemon   u:object_r:remosaic_daemon_exec:s0
 
 # Data files
 /data/vendor/fpc(/.*)?                        u:object_r:fingerprint_data_file:s0
@@ -23,8 +29,8 @@
 /vendor/bin/glgps                             u:object_r:glgps_exec:s0
 /vendor/bin/ignss_2_0                         u:object_r:hal_gnss_default_exec:s0
 /vendor/bin/lhd                               u:object_r:lhd_exec:s0
-/vendor/bin/mlipayd@1\.1                      u:object_r:hal_mlipay_default_exec:s0
 /vendor/bin/nv_mac                            u:object_r:wcnss_service_exec:s0
+/(odm|vendor/odm)/bin/shrmts_usr              u:object_r:shrmts_usr_exec:s0
 
 # Fingerprint devices
 /dev/goodix_fp                                u:object_r:fingerprint_device:s0
@@ -49,13 +55,22 @@
 /sys/devices/platform/soc/[a-z0-9]+.i2c/i2c-[0-9]/[0-9]-[a-z0-9]+/leds/ir(/.*)?                         u:object_r:sysfs_leds:s0
 
 # HALs
-/vendor/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.xiaomi                               u:object_r:hal_fingerprint_default_exec:s0
 /vendor/bin/hw/android\.hardware\.neuralnetworks@1\.2-service-qti                                       u:object_r:hal_neuralnetworks_default_exec:s0
-/vendor/bin/hw/vendor\.lineage\.livedisplay-service\.xiaomi_sdm845                                      u:object_r:hal_lineage_livedisplay_qti_exec:s0
+/vendor/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service\.sharp                        u:object_r:hal_fingerprint_default_exec:s0
+/vendor/bin/hw/android\.hardware\.nfc@1\.2-service\.cxd224x                                          u:object_r:hal_nfc_default_exec:s0
+/(odm|vendor/odm)/bin/hw/vendor\.sharp\.hardware\.shnvm@1\.0-service                                 u:object_r:hal_shnvm_default_exec:s0
+/(odm|vendor/odm)/bin/hw/vendor\.sharp\.hardware\.thermal@1\.1-service                               u:object_r:hal_sh_thermal_default_exec:s0
+
+# NFC devices
+/dev/cxd224x-i2c                              u:object_r:nfc_device:s0
+/dev/snfc_en                                  u:object_r:nfc_device:s0
 
 # Persist files
 /mnt/vendor/persist/audio(/.*)?               u:object_r:persist_audio_file:s0
 /mnt/vendor/persist/camera(/.*)?              u:object_r:persist_camera_file:s0
+
+# Sensors devices
+/dev/shub_io_.*                               u:object_r:shub_device:s0
 
 # Sensors nodes
 /sys/devices/virtual/touch/tp_dev/fp_state                                                              u:object_r:sysfs_sensors:s0
