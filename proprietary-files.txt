@@ -105,18 +105,20 @@ vendor/lib/btaudio_offload_if.so
 vendor/lib/libbluetooth_audio_session_qti.so
 
 # CDSP
-vendor/bin/cdsprpcd
-vendor/lib/libcdsp_default_listener.so
-vendor/lib/libcdsprpc.so
-vendor/lib/libfastcrc.so
 vendor/lib/libmdsprpc.so
-vendor/lib/libsdsprpc.so
-vendor/lib/libsysmon_cdsp_skel.so
-vendor/lib64/libcdsp_default_listener.so
-vendor/lib64/libcdsprpc.so
 vendor/lib64/libmdsprpc.so
-vendor/lib64/libsdsprpc.so
-vendor/lib64/libsysmon_cdsp_skel.so
+
+# CDSP - from SHIFT6MQ.SOS.5.0.G.20240820-RELEASE-OTA
+vendor/bin/cdsprpcd|bf36700de369628c04da2968929e7a8f4edafa28
+vendor/lib/libcdsp_default_listener.so|58fceb94b180477a438ba0ddee4e25dc13c70239
+vendor/lib/libcdsprpc.so|22fe0d97a91e4fc9846f72fe170a5eac1e182fd2
+vendor/lib/libfastcrc.so|cd0ad3e6b1ae18bbc925bc9efd7b9a8b9b5cc879
+vendor/lib/libsdsprpc.so|5f9b0ebfb9e6667d24579e18b0bb803b35d9ce61
+vendor/lib/libsysmon_cdsp_skel.so|9ab2fd1dc62bb0fe4d98f713a224ec54124c5dcb
+vendor/lib64/libcdsp_default_listener.so|5c2ff4822c89fc0db160515bd8593800457e7f8c
+vendor/lib64/libcdsprpc.so|8d2367670421a90ccd375624e7c16868abdd65c1
+vendor/lib64/libsdsprpc.so|5837406a179e8964aac9d3752d18e5b51ac7e0b7
+vendor/lib64/libsysmon_cdsp_skel.so|e16a11b61e4ce3802211ad1d0572df64cf2ed14b
 
 # Charger
 vendor/bin/hvdcp_opti
