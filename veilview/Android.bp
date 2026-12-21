@@ -1,0 +1,26 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "VeilView",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    platform_apis: true,
+    system_ext_specific: true,
+    certificate: "platform",
+    privileged: true,
+    static_libs: [
+        "kotlin-stdlib",
+        "androidx.preference_preference",
+        "org.lineageos.platform.internal",
+        "SettingsLib",
+    ],
+    defaults: [
+        "SettingsLibDefaults",
+    ],
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+    },
+}

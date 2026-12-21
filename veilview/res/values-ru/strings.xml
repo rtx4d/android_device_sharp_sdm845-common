@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="veilview_title">Защита от подглядывания</string>
+    <string name="veilview_summary">Включить защиту от подглядывания, чтобы другие не видели дисплей.</string>
+    <string name="veilview_enable_title">Использовать защиту от подглядывания</string>
+    <string name="veilview_pattern_title">Настройка шаблона</string>
+    <string name="veilview_density_title">Настройка плотности</string>
+
+    <string name="veilview_pattern_1">Шаблон полноэкранного режима 1</string>
+    <string name="veilview_pattern_2">Шаблон полноэкранного режима 2</string>
+    <string name="veilview_pattern_3">Шаблон полноэкранного режима 3</string>
+    <string name="veilview_pattern_4">Шаблон полноэкранного режима 4</string>
+    <string name="veilview_pattern_custom">Своё изображение</string>
+
+    <string name="veilview_custom_image_title">Выбрать изображение</string>
+    <string name="veilview_custom_image_summary">Изображение обрезается по экрану и упрощается до 8 цветов</string>
+    <string name="veilview_custom_image_failed">Не удалось загрузить изображение</string>
+
+    <string name="veilview_density_low">Низкая</string>
+    <string name="veilview_density_normal">Нормальная</string>
+    <string name="veilview_density_high">Высокая</string>
+</resources>

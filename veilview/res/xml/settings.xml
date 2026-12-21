@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/veilview_title">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="veilview_enabled"
+        android:title="@string/veilview_enable_title"
+        android:defaultValue="false" />
+
+    <ListPreference
+        android:key="veilview_pattern"
+        android:title="@string/veilview_pattern_title"
+        android:entries="@array/veilview_pattern_entries"
+        android:entryValues="@array/veilview_pattern_values"
+        android:defaultValue="0"
+        android:summary="%s" />
+
+    <Preference
+        android:key="veilview_custom_image"
+        android:title="@string/veilview_custom_image_title"
+        android:summary="@string/veilview_custom_image_summary" />
+
+    <ListPreference
+        android:key="veilview_density"
+        android:title="@string/veilview_density_title"
+        android:entries="@array/veilview_density_entries"
+        android:entryValues="@array/veilview_density_values"
+        android:defaultValue="1"
+        android:summary="%s" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="veilview_footer"
+        android:title="@string/veilview_summary"
+        android:selectable="false" />
+
+</PreferenceScreen>

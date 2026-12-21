@@ -1,0 +1,2 @@
+# Inflated from XML
+-keep class org.lineageos.veilview.SettingsFragment

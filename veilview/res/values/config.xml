@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- QDCM display mode ids for low, normal and high density. LiveDisplay
+         filters these modes out, so they are not looked up by name. -->
+    <integer-array name="config_densityDisplayModes" translatable="false">
+        <item>22</item>
+        <item>21</item>
+        <item>20</item>
+    </integer-array>
+</resources>

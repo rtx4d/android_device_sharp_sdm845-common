@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="veilview_title">VeilView</string>
+    <string name="veilview_summary">Enable VeilView to prevent others from seeing the display.</string>
+    <string name="veilview_enable_title">Use VeilView</string>
+    <string name="veilview_pattern_title">Pattern setting</string>
+    <string name="veilview_density_title">Density setting</string>
+
+    <string name="veilview_pattern_1">Full screen pattern 1</string>
+    <string name="veilview_pattern_2">Full screen pattern 2</string>
+    <string name="veilview_pattern_3">Full screen pattern 3</string>
+    <string name="veilview_pattern_4">Full screen pattern 4</string>
+    <string name="veilview_pattern_custom">Custom image</string>
+
+    <string name="veilview_custom_image_title">Choose image</string>
+    <string name="veilview_custom_image_summary">The image is cropped to the screen and reduced to 8 colors</string>
+    <string name="veilview_custom_image_failed">Unable to load the image</string>
+
+    <string name="veilview_density_low">Low</string>
+    <string name="veilview_density_normal">Normal</string>
+    <string name="veilview_density_high">High</string>
+
+    <string-array name="veilview_pattern_entries" translatable="false">
+        <item>@string/veilview_pattern_1</item>
+        <item>@string/veilview_pattern_2</item>
+        <item>@string/veilview_pattern_3</item>
+        <item>@string/veilview_pattern_4</item>
+        <item>@string/veilview_pattern_custom</item>
+    </string-array>
+    <string-array name="veilview_pattern_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+
+    <!-- Indices into the VeilView display modes, see VeilView.DENSITY_MODES -->
+    <string-array name="veilview_density_entries" translatable="false">
+        <item>@string/veilview_density_low</item>
+        <item>@string/veilview_density_normal</item>
+        <item>@string/veilview_density_high</item>
+    </string-array>
+    <string-array name="veilview_density_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>
