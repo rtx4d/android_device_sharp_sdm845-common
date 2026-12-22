@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="fingerprint_gestures_title">Жесты на сканере отпечатков</string>
+    <string name="fingerprint_gestures_summary">Использовать сканер отпечатков как кнопку навигации при включённом экране</string>
+    <string name="fingerprint_gesture_single_tap">Касание</string>
+    <string name="fingerprint_gesture_hold">Долгое касание</string>
+    <string name="fingerprint_gesture_swipe_left">Свайп влево</string>
+    <string name="fingerprint_gesture_swipe_right">Свайп вправо</string>
+
+    <string name="fingerprint_gesture_action_none">Нет действия</string>
+    <string name="fingerprint_gesture_action_home">Домой</string>
+    <string name="fingerprint_gesture_action_back">Назад</string>
+    <string name="fingerprint_gesture_action_recents">Недавние приложения</string>
+    <string name="fingerprint_gesture_action_assistant">Ассистент</string>
+</resources>

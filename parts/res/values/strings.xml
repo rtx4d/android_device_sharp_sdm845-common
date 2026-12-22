@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="fingerprint_gestures_title">Fingerprint sensor gestures</string>
+    <string name="fingerprint_gestures_summary">Use the fingerprint sensor as a navigation button while the screen is on</string>
+    <string name="fingerprint_gesture_single_tap">Tap</string>
+    <string name="fingerprint_gesture_hold">Touch &amp; hold</string>
+    <string name="fingerprint_gesture_swipe_left">Swipe left</string>
+    <string name="fingerprint_gesture_swipe_right">Swipe right</string>
+
+    <string name="fingerprint_gesture_action_none">No action</string>
+    <string name="fingerprint_gesture_action_home">Home</string>
+    <string name="fingerprint_gesture_action_back">Back</string>
+    <string name="fingerprint_gesture_action_recents">Recent apps</string>
+    <string name="fingerprint_gesture_action_assistant">Assistant</string>
+
+    <string-array name="fingerprint_gesture_action_entries" translatable="false">
+        <item>@string/fingerprint_gesture_action_none</item>
+        <item>@string/fingerprint_gesture_action_home</item>
+        <item>@string/fingerprint_gesture_action_back</item>
+        <item>@string/fingerprint_gesture_action_recents</item>
+        <item>@string/fingerprint_gesture_action_assistant</item>
+    </string-array>
+
+    <!-- HAL navigation events that send the matching keys -->
+    <string-array name="fingerprint_gesture_action_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>6</item>
+        <item>5</item>
+        <item>2</item>
+    </string-array>
+</resources>

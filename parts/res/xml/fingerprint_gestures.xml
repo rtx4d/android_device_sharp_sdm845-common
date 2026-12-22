@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/fingerprint_gestures_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="fp_gestures_top_intro"
+        android:title="@string/fingerprint_gestures_summary" />
+
+    <ListPreference
+        android:key="fp_gesture_single_tap"
+        android:title="@string/fingerprint_gesture_single_tap"
+        android:entries="@array/fingerprint_gesture_action_entries"
+        android:entryValues="@array/fingerprint_gesture_action_values"
+        android:defaultValue="0"
+        android:summary="%s" />
+
+    <ListPreference
+        android:key="fp_gesture_hold"
+        android:title="@string/fingerprint_gesture_hold"
+        android:entries="@array/fingerprint_gesture_action_entries"
+        android:entryValues="@array/fingerprint_gesture_action_values"
+        android:defaultValue="0"
+        android:summary="%s" />
+
+    <ListPreference
+        android:key="fp_gesture_swipe_left"
+        android:title="@string/fingerprint_gesture_swipe_left"
+        android:entries="@array/fingerprint_gesture_action_entries"
+        android:entryValues="@array/fingerprint_gesture_action_values"
+        android:defaultValue="0"
+        android:summary="%s" />
+
+    <ListPreference
+        android:key="fp_gesture_swipe_right"
+        android:title="@string/fingerprint_gesture_swipe_right"
+        android:entries="@array/fingerprint_gesture_action_entries"
+        android:entryValues="@array/fingerprint_gesture_action_values"
+        android:defaultValue="0"
+        android:summary="%s" />
+
+</PreferenceScreen>
