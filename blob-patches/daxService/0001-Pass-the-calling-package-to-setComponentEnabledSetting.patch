@@ -1,0 +1,51 @@
+daxService: Pass the calling package to setComponentEnabledSetting()
+
+diff --git a/smali/com/dolby/daxservice/DaxApplication.smali b/smali/com/dolby/daxservice/DaxApplication.smali
+index 86e39fe..2a97c20 100644
+--- a/smali/com/dolby/daxservice/DaxApplication.smali
++++ b/smali/com/dolby/daxservice/DaxApplication.smali
+@@ -94,7 +94,7 @@
+     invoke-virtual {p0, v1}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
+ 
+     .line 51
+-    invoke-interface {v0, v2, v4, v4, p1}, Landroid/content/pm/IPackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;III)V
++    invoke-static {v0, v2, v4, v4, p1}, Lcom/dolby/daxservice/DaxApplication;->setComponentEnabledSetting(Landroid/content/pm/IPackageManager;Landroid/content/ComponentName;III)V
+ 
+     goto :goto_0
+ 
+@@ -107,7 +107,7 @@
+     const/4 p0, 0x2
+ 
+     .line 55
+-    invoke-interface {v0, v2, p0, v4, p1}, Landroid/content/pm/IPackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;III)V
++    invoke-static {v0, v2, p0, v4, p1}, Lcom/dolby/daxservice/DaxApplication;->setComponentEnabledSetting(Landroid/content/pm/IPackageManager;Landroid/content/ComponentName;III)V
+     :try_end_0
+     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+ 
+@@ -123,6 +123,26 @@
+     return-void
+ .end method
+ 
++.method private static setComponentEnabledSetting(Landroid/content/pm/IPackageManager;Landroid/content/ComponentName;III)V
++    .locals 6
++
++    move-object v0, p0
++
++    move-object v1, p1
++
++    move v2, p2
++
++    move v3, p3
++
++    move v4, p4
++
++    const-string v5, "com.dolby.daxservice"
++
++    invoke-interface/range {v0 .. v5}, Landroid/content/pm/IPackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;IIILjava/lang/String;)V
++
++    return-void
++.end method
++
+ .method public static isVqeEffectAvailable()Z
+     .locals 1
+ 

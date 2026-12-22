@@ -9,3 +9,6 @@ allow hal_audio_default audio_socket:sock_file rw_file_perms;
 
 dontaudit hal_audio_default audio_prop:file read;
 dontaudit hal_audio_default sysfs:dir read;
+
+# Dolby
+hal_client_domain(hal_audio_default, hal_dms)
