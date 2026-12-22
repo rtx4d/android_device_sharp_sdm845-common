@@ -94,6 +94,7 @@ PRODUCT_PACKAGES += \
     android.hardware.soundtrigger@2.2-impl:32 \
     audio.r_submix.default \
     audio.usbv2.default \
+    libdapeffect:32 \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \

@@ -81,6 +81,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libutils-v33.so'),
     'vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.sharp.rc': blob_fixup()
         .regex_replace(r'(?m)fingerprint@2\.1-service$', 'fingerprint@2.1-service.sharp'),
+    'vendor/lib/soundfx/libswdap.so': blob_fixup()
+        .binary_regex_replace(b'\x41\xf6\xe3\x30\xc3\xf6\xb9\x00', b'\x41\xf6\xc3\x30\xc3\xf6\xb9\x00'),
     'vendor/lib64/com.fingerprints.extension@1.0.so': blob_fixup()
         .replace_needed('libhidlbase.so', 'libhidlbase-v32.so'),
     ('vendor/lib64/libwvhidl.so', 'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()
