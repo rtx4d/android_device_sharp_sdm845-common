@@ -1,0 +1,7 @@
+on early-boot
+    chown system system /sys/kernel/shtps/shtpsif/glove_enable
+
+service vendor.touch-hal /vendor/bin/hw/vendor.lineage.touch-service.sharp_sdm845
+    class hal
+    user system
+    group system
