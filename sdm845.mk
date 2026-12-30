@@ -93,6 +93,7 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.service \
     android.hardware.soundtrigger@2.3-impl:32 \
     audio.primary.sdm845:32 \
+    audio_amplifier.sdm845:32 \
     audio.r_submix.default \
     audio.usbv2.default \
     liba2dpoffload:32 \
