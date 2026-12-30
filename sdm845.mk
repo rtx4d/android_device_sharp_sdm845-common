@@ -91,13 +91,23 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@6.0-impl:32 \
     android.hardware.audio.effect@6.0-impl:32 \
     android.hardware.audio.service \
-    android.hardware.soundtrigger@2.2-impl:32 \
+    android.hardware.soundtrigger@2.3-impl:32 \
+    audio.primary.sdm845:32 \
     audio.r_submix.default \
     audio.usbv2.default \
+    liba2dpoffload:32 \
+    libbatterylistener:32 \
+    libcomprcapture:32 \
+    libexthwplugin:32 \
+    libhdmiedid:32 \
+    libhfp:32 \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
+    libsndmonitor:32 \
+    libspkrprot:32 \
     libvolumelistener \
+    sound_trigger.primary.sdm845:32 \
     tinymix
 
 PRODUCT_COPY_FILES += \
